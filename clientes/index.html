@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clientes | My Mentor</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://mymentor-acesso.hugocostacelular.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="description" content="Área para salvar meus aplicativos no celular e ler os manuais.">
+<meta name="theme-color" content="#17140F">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/img/icone-192.png">
+<link rel="apple-touch-icon" href="/assets/img/icone-180.png">
+<link rel="preload" href="/assets/fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/clientes.css">
+<script src="/assets/js/clientes.js" defer></script>
+</head>
+<body class="clientes">
+<main class="cl-wrap">
+<a class="cl-logo" href="/" aria-label="My Mentor, página inicial"><img src="/assets/img/logo-mymentor.png" alt="My Mentor"></a>
+<nav class="site-menu" aria-label="Menu principal"><a href="/">Início</a><a href="/clientes/" aria-current="page">Clientes</a></nav>
+
+<section id="cl-carregando" class="cl-entrada" role="status"><p>Conferindo seu acesso...</p></section>
+
+<section id="cl-entrada" class="cl-entrada" hidden>
+<p class="cl-rotulo">Área de clientes</p>
+<h1>Que bom ter você aqui</h1>
+<p class="cl-intro">Digite o código que eu te enviei para salvar meus aplicativos no celular e ler os manuais. Seu código é pessoal e permanente: use o mesmo em todos os aplicativos e aqui no site, quantas vezes precisar.</p>
+<form id="cl-form" novalidate>
+<label for="cl-codigo">Código de acesso</label>
+<input id="cl-codigo" name="codigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="MM-XXXX-XXXX" maxlength="14" required aria-describedby="cl-erro">
+<p id="cl-erro" class="cl-erro" role="alert"></p>
+<button class="btn cl-btn" id="cl-enviar" type="submit">Entrar</button>
+</form>
+<div class="cl-nota">
+<p><strong>Já usa algum aplicativo instalado?</strong> Não reinstale. Abra o ícone antigo e, se ele pedir, baixe um backup e use o mesmo código que eu te enviei dentro do próprio aplicativo.</p>
+</div>
+<p class="cl-ajuda">Não recebeu seu código? <a href="https://wa.me/5531984239778" target="_blank" rel="noopener">Fale pelo WhatsApp</a>.</p>
+</section>
+
+<section id="cl-problema" class="cl-entrada" hidden>
+<p class="cl-rotulo">Área de clientes</p>
+<h1 id="cl-problema-titulo">Acesso indisponível</h1>
+<p id="cl-problema-msg" class="cl-intro" role="alert"></p>
+<button class="btn cl-btn" id="cl-repetir" type="button">Verificar novamente</button>
+<a class="btn cl-btn cl-sec" href="https://wa.me/5531984239778" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+<button class="cl-texto" type="button" data-sair>Sair</button>
+</section>
+
+<section id="cl-lista" hidden aria-labelledby="cl-titulo">
+<div class="cl-topo">
+<div><p class="cl-rotulo">Área de clientes</p><h1 id="cl-titulo">Meus aplicativos</h1></div>
+<button class="cl-texto cl-sair" type="button" data-sair>Sair</button>
+</div>
+<p class="cl-intro" id="cl-saudacao"></p>
+<p class="cl-dica" id="cl-dica"></p>
+<p class="cl-offline" id="cl-offline" role="status" hidden>Você está sem internet. Conecte-se antes de salvar um aplicativo.</p>
+<div id="cl-cards" class="cl-cards"></div>
+<div class="cl-nota cl-nota-final">
+<p><strong>Já tem algum destes aplicativos no celular?</strong> Não instale outro. Continue usando o ícone antigo, onde estão seus dados. No iPhone, um ícone novo abre sem os registros anteriores.</p>
+</div>
+<p class="cl-nota">Se um aplicativo pedir código, use o mesmo código que eu te enviei. Não precisa pedir outro para cada aplicativo.</p>
+<p class="cl-ajuda">Se precisar de ajuda para salvar algum aplicativo, <a href="https://wa.me/5531984239778" target="_blank" rel="noopener">fale comigo pelo WhatsApp</a>.</p>
+</section>
+<noscript><p class="cl-intro">Ative o JavaScript no navegador para entrar na área de clientes.</p></noscript>
+</main>
+</body>
+</html>
