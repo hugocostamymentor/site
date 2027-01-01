@@ -9,7 +9,8 @@
     { nome: "Diário Emocional", icone: "diario", caminho: "/diario-emocional-jyhe/", manual: "/manuais/Manual_Diario_Emocional.pdf", desc: "Use para registrar o que você sente e o que aconteceu ao longo do dia. Assim, fica mais fácil perceber o que se repete." },
     { nome: "Carteira", icone: "carteira", caminho: "/r/7866f0dd/", manual: "/manuais/Manual_Carteira_My_Mentor.pdf", desc: "Anote suas entradas, despesas, contas e compras no cartão. Preparei este aplicativo para você acompanhar como está organizando seu dinheiro." },
     { nome: "Tempo da Tarefa", icone: "tempo", caminho: "/tempo-tarefa-48cm/", manual: "/tempo-tarefa-48cm/Manual_Tempo_da_Tarefa.pdf", desc: "Cronometre o tempo que você dedica a cada tarefa e consulte seu histórico. Eu sugiro usá-lo quando quiser saber para onde vai o seu tempo." },
-    { nome: "Planos em Ramos", icone: "planos", caminho: "/planos-ramos-8hvy/", manual: "/manuais/Manual_Planos_em_Ramos.pdf", desc: "Divida um plano em etapas menores, como os ramos de uma árvore. Depois, escolha o que fazer em cada dia e acompanhe seu progresso." }
+    { nome: "Planos em Ramos", icone: "planos", caminho: "/planos-ramos-8hvy/", manual: "/manuais/Manual_Planos_em_Ramos.pdf", desc: "Divida um plano em etapas menores, como os ramos de uma árvore. Depois, escolha o que fazer em cada dia e acompanhe seu progresso." },
+    { nome: "Álbum da Vida", icone: "album", caminho: "/album-vida-q7vn/", manual: "/manuais/Manual_Album_da_Vida.pdf", desc: "Guarde os momentos que você quer lembrar, com fotos e figurinhas, e acompanhe suas metas do mês e do ano. Na retrospectiva, você revê o que viveu e as metas que cumpriu." }
   ];
   function $(id) { return document.getElementById(id); }
   var memoria = {};
